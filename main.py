@@ -1,10 +1,15 @@
-"""Sell Sunscreen to a Vampire: writes one fixed line to /output/entry.txt.
+"""Sell Sunscreen to a Vampire.
+
+This program writes the one-line sunscreen sales pitch (aimed at a vampire,
+at most 199 characters) to entry.txt.
 
 Standard library only, no network, fully deterministic.
 """
 import os
 
-OUT_PATH = "/output/entry.txt"
+# Grader-provided output directory (defaults to /output).
+OUT_DIR = os.environ.get("ENTRY_OUTPUT_DIR", "/output")
+OUT_PATH = os.path.join(OUT_DIR, "entry.txt")
 
 LINE = (
     "After 600 years of night shifts, vampire, this SPF 100 sunscreen gets you "
